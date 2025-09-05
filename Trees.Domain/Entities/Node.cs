@@ -40,12 +40,6 @@ namespace Trees.Domain.Entities
 
         public void Rename(string newName)
         {
-            if (string.IsNullOrWhiteSpace(newName))
-                throw new SecureException("Node name cannot be empty");
-
-            if (newName.Length > 255)
-                throw new SecureException("Node name cannot exceed 255 characters");
-
             Name = newName;
         }
 
